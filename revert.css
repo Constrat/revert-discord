@@ -21,6 +21,19 @@
   --custom-guild-list-width: calc(max(var(--guildbar-avatar-size), var(--guildbar-folder-size)) + var(--custom-guild-list-padding) * 2);
 }
 
+/* Only the top bar strip (0 to --custom-app-top-bar-height) should drag the window.
+   Everything below that, including the part of the bar that overlaps the header, must not. */
+body::after {
+  content: "";
+  position: fixed;
+  top: var(--custom-app-top-bar-height);
+  left: 0;
+  width: 100%;
+  height: 20px;
+  -webkit-app-region: no-drag;
+  pointer-events: none;
+}
+
 nav[class*="guilds_"] {
 
   [class*="wrapper_"]:not([class*="listItem_"] > [class*="wrapper_"]),
