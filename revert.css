@@ -17,7 +17,7 @@
   --guildbar-folder-size: var(--guildbar-avatar-size);
   --folder-blob-scale: var(--blob-scale);
   --custom-guild-list-padding: 12px;
-  --custom-app-top-bar-height: 23px;
+  --custom-app-top-bar-height: 32px;
   --custom-guild-list-width: calc(max(var(--guildbar-avatar-size), var(--guildbar-folder-size)) + var(--custom-guild-list-padding) * 2);
 }
 
@@ -126,7 +126,6 @@ nav[class*="guilds_"] {
   }
 }
 
-
 /* ==========================================================================
    Messages
    ========================================================================== */
@@ -153,137 +152,16 @@ nav[class*="guilds_"] {
   border-radius: 0 !important;
 }
 
-
-/* ==========================================================================
-   Top bar
-   ========================================================================== */
-
-.bar_3zSH5d {
-  padding: 0 12px 0 !important;
-  height: 65px;
-  margin-top: -32px;
-}
-
-.bar_3zSH5d.theme-dark.images-dark.titleBar_9Aa-7R {
-  height: 58px !important;
-}
-
-.bar_3zSH5d .title_3zSH5d {
-  text-align: start;
-  display: block;
-  position: absolute;
-  margin-bottom: 30px;
-  background-repeat: no-repeat;
-  transform: translateY(40px) translateX(12px) scale(1.01);
-  width: 52px;
-
-  .text-sm\/medium,
-  svg,
-  .guildIcon {
-    display: none;
-  }
-}
-
-.bar_3zSH5d .trailing_3zSH5d {
-  top: 46px;
-  left: 6px;
-  gap: 0;
-  z-index: 104;
-
-  .clickable_fErCLM {
-    top: 1px;
-  }
-}
-
-/* Trailing button offsets: with guild sidebar open */
-body:has(.guildSidebar_z_gUBg) .bar_3zSH5d .trailing_3zSH5d .clickable_fErCLM {
-  left: -481px;
-}
-
-/* Trailing button offsets: per notice type */
-body:has(.notice_Q02kKo.notice_INrZ8n.colorBrand_Q02kKo) .bar_3zSH5d .trailing_3zSH5d .clickable_fErCLM {
-  top: 41.5px;
-}
-
-body:has(.notice_Q02kKo.colorWarning_Q02kKo) .bar_3zSH5d .trailing_3zSH5d .clickable_fErCLM,
-body:has(.notice_Q02kKo.colorDefault_Q02kKo) .bar_3zSH5d .trailing_3zSH5d .clickable_fErCLM {
-  top: 37px;
-}
-
-body:has(.notice_6g5Jai) .bar_3zSH5d .trailing_3zSH5d .clickable_fErCLM {
-  top: 54px;
-}
-
-.toolbar_ybUK7Z {
-  padding-right: 24px;
-}
-
-.sidebarList_pog62O.sidebarListRounded_pog62O {
-  border-radius: 0 !important;
-}
-
-/* Server tab emoji: move down */
-.wrapper_nLdsb1.categoryList_-sZhZn {
-  position: absolute;
-  top: 56px;
-}
-
-/* z-index stacking */
-.chat_z_gUBg.chat_xTP3zy,
-.container_rhYbEd,
-.chat_z_gUBg.page_zjGJlN,
-.inner_P1YEjQ {
-  z-index: 104;
-}
-
-
-/* ==========================================================================
-   Window buttons
-   ========================================================================== */
-
-.winButtons_3zSH5d {
-  position: absolute !important;
-  gap: unset !important;
-  bottom: 35px !important;
-  right: -6px !important;
-  z-index: 3001 !important;
-  -webkit-app-region: no-drag !important;
-}
-
-/* Inside settings */
-div[class="bar_3zSH5d systemBar_3zSH5d fixed_3zSH5d show_3zSH5d"] .winButtons_3zSH5d,
-div[class="bar_3zSH5d systemBar_3zSH5d fixed_3zSH5d show_3zSH5d disablePointerEvents_3zSH5d"] .winButtons_3zSH5d {
-  bottom: 27px !important;
-}
-
-/* Popout windows */
-.popout_9Aa-7R .winButtons_3zSH5d {
-  bottom: 18px !important;
-}
-
-.winButtons_3zSH5d .winButton_3zSH5d {
-  align-items: center !important;
-  width: 28px !important;
-  height: 24px !important;
-}
-
-.winButtonsWithDivider_3zSH5d:before {
-  border: unset;
-}
-
-
 /* ==========================================================================
    Hidden elements (comment out a line to bring it back)
    ========================================================================== */
-
+.search_nS9Yqn,
 .title_LnjVAX,
 /* Original top title */
 .trailing_3zSH5d>a,
 /* Help button */
 .clickable_fErCLM[aria-label="DevTools"],
 /* DevTools menu */
-.backForwardButtons_nS9Yqn,
-/* Back/forward buttons */
 .channelAppLauncher_e6e74f,
 /* App launcher in chat bar */
 .buttonContainer_s8hOwn,
@@ -297,5 +175,5 @@ div[class="bar_3zSH5d systemBar_3zSH5d fixed_3zSH5d show_3zSH5d disablePointerEv
 /* Experiment icon / checkpoint */
 .wrapper_jdr5pz.wrapperVisible_jdr5pz {
   /* Ad quests */
-  display: none;
+  display: none !important;
 }
