@@ -4,7 +4,7 @@
 
 In an ideal world I would bring this theme to the new Discord, but I don't think I will.
 
-<img src="https://media1.tenor.com/m/WRsM1KmMnooAAAAC/no-i-don%27t-think-i-will.gif" width=100>
+<img src="https://media1.tenor.com/m/WRsM1KmMnooAAAAC/no-i-don%27t-think-i-will.gif" width=250>
 
 
 A custom CSS theme that reverts Discord's interface to a more classic appearance.
